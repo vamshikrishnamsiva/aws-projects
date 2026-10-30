@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hosted on Amazon S3</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="bar">
+            <div class="logo">my<b>cloud</b>site</div>
+            <nav>
+                <a href="#how">How it works</a>
+                <a href="#features">Features</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h1>This page is served straight from Amazon S3.</h1>
+            <p>No servers to patch, no instances to run. Just files in a bucket, delivered over HTTP.</p>
+            <a class="btn" href="#how">See how it works</a>
+        </div>
+    </section>
+
+    <main>
+        <h2 id="how">How it works</h2>
+        <div class="flow">
+            <div class="node">Browser<small>HTTP request</small></div>
+            <div class="arrow">&rarr;</div>
+            <div class="node">Amazon S3<small>Static website endpoint</small></div>
+            <div class="arrow">&rarr;</div>
+            <div class="node">index.html<small>Served from the bucket</small></div>
+        </div>
+
+        <h2 id="features">Why S3 for a static site</h2>
+        <div class="list">
+            <div class="row"><strong>No servers</strong><span>Nothing to patch or restart. Files in a bucket, served
+                    over HTTP.</span></div>
+            <div class="row"><strong>Durable storage</strong><span>S3 is built for 99.999999999% object
+                    durability.</span></div>
+            <div class="row"><strong>Pay per use</strong><span>You pay for storage and requests only.</span></div>
+            <div class="row"><strong>Easy updates</strong><span>Upload a new file with <code>aws s3 cp</code> and the
+                    site is updated.</span></div>
+        </div>
+    </main>
+
+    <footer>
+        Hosted on <b>Amazon S3</b> &middot; <span id="year"></span>
+    </footer>
+
+    <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
