@@ -1,0 +1,93 @@
+# AWS Hands-On Projects
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/DevOps-Cloud_Architecture-blue?style=for-the-badge" alt="DevOps" />
+  <img src="https://img.shields.io/badge/AWS_Projects-4/6_Completed-success?style=for-the-badge" alt="AWS Projects" />
+</p>
+
+A collection of hands-on AWS cloud infrastructure, serverless, monitoring, CI/CD, and FinOps automation projects.
+
+---
+
+## Project 01 — AWS Production VPC Setup & Highly Available Multi-Tier Architecture
+
+Designed and deployed a secure, fault-tolerant multi-AZ VPC architecture (`us-east-1a` & `us-east-1b`) featuring public/private subnets, Internet Gateway, NAT Gateways, a Bastion Host, an Auto Scaling Group, and an Application Load Balancer.
+
+<p align="center">
+  <a href="./project01/README.md">
+    <img src="./project01/public/infra.gif" alt="AWS Production Infrastructure Architecture" />
+  </a>
+</p>
+
+- **Project Link:** [Project 01 Documentation](./project01/README.md)
+- **Demo:** [Watch Here](https://youtu.be/JEoUEBt6pOc)
+
+---
+
+## Project 02 — AWS S3 Static Website Hosting
+
+Hosted a fully serverless static website on Amazon S3 (`prod-portfolio-086`) by enabling Static Website Hosting, disabling Block Public Access, and attaching a public-read `s3:GetObject` bucket policy.
+
+<p align="center">
+  <a href="./project02/README.md">
+    <img src="./project02/public/S3StorageClassess.png" alt="AWS S3 Static Website Hosting" />
+  </a>
+</p>
+
+- **Project Link:** [Project 02 Documentation](./project02/README.md)
+- **Demo:** [Watch Here](https://youtu.be/goPLtLPoaFs)
+
+---
+
+## Project 03 — AWS Infrastructure Automation *(In Progress)*
+
+<p>
+  <img src="https://img.shields.io/badge/AWS_Projects-In_Progress-yellow?style=for-the-badge" alt="AWS Projects" />
+</p>
+
+> [!IMPORTANT]
+> Currently working on this project — documentation and demo coming soon.
+
+---
+
+## Project 04 — AWS CI/CD Pipeline Automation *(In Progress)*
+
+<p>
+  <img src="https://img.shields.io/badge/AWS_Projects-In_Progress-yellow?style=for-the-badge" alt="AWS Projects" />
+</p>
+
+> [!IMPORTANT]
+> Currently working on this project — documentation and demo coming soon.
+
+- **GitHub Repository:** [aws-projects-cicd01](https://github.com/vamshikrishnamsiva/aws-projects-cicd01)
+
+---
+
+## Project 05 — AWS CloudWatch Alarm for EC2 CPU Utilization with SNS Email Notifications
+
+Configured proactive server monitoring using an Amazon CloudWatch Metric Alarm (`CPUUtilization >= 45%`) connected to an Amazon SNS email topic, validated with a Python CPU load simulation script.
+
+<p align="center">
+  <a href="./project05/README.md">
+    <img src="./project05/public/CloudWatch.gif" alt="AWS CloudWatch Alarm Animation" />
+  </a>
+</p>
+
+- **Project Link:** [Project 05 Documentation](./project05/README.md)
+- **Demo:** [Watch Here](https://youtu.be/I3rj_4BuBmk)
+
+---
+
+## Project 06 — AWS EBS Snapshot Cost Optimization using AWS Lambda & Boto3
+
+Built a serverless AWS FinOps cleanup solution using AWS Lambda (`boto3`) and least-privilege IAM inline policies to automatically retain active snapshots and delete stale or orphaned EBS snapshots.
+
+<p align="center">
+  <a href="./project06/README.md">
+    <img src="./project06/public/CloudWatch.gif" alt="AWS EBS Snapshot Cost Optimization Animation" />
+  </a>
+</p>
+
+- **Project Link:** [Project 06 Documentation](./project06/README.md)
+- **Demo:** [Watch Here](https://youtu.be/Kx_S4AqvnjA)
