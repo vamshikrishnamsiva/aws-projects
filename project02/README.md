@@ -15,11 +15,35 @@
 </p>
 
 ![S3 Storage Classes](public/S3StorageClassess.png)
+---
+<details>
+<summary><strong>Project 07: Static Website Hosting on Amazon S3 with CloudFront & Origin Access Control (OAC) (Click here to expand)</strong></summary>
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="Amazon S3" />
+  <img src="https://img.shields.io/badge/Amazon_CloudFront-8C4FFF?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="Amazon CloudFront" />
+  <img src="https://img.shields.io/badge/OAC-Private_Origin-blue?style=for-the-badge" alt="Origin Access Control" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Status" />
+</p>
+
+<p align="center">
+  <a href="../project07/README.md">
+    <img src="https://img.shields.io/badge/Project_07-View_Repo_%26_Docs-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project 07 Repo" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="../project07/README.md">
+    <img src="../project07/public/S3_cloudfront.gif" alt="Amazon S3 and CloudFront OAC Architecture Animation" />
+  </a>
+</p>
+</details>
 
 ---
 
 ## Table of Contents
 - [AWS S3 Static Website Hosting](#aws-s3-static-website-hosting)
+  - [](#)
   - [Table of Contents](#table-of-contents)
   - [1. Objective \& Architecture Overview](#1-objective--architecture-overview)
     - [Architecture Highlights](#architecture-highlights)
