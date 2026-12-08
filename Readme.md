@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/DevOps-Cloud_Architecture-blue?style=for-the-badge" alt="DevOps" />
-  <img src="https://img.shields.io/badge/AWS_Projects-4/6_Completed-success?style=for-the-badge" alt="AWS Projects" />
+  <img src="https://img.shields.io/badge/AWS_Projects-5/7_Completed-success?style=for-the-badge" alt="AWS Projects" />
 </p>
 
 A collection of hands-on AWS cloud infrastructure, serverless, monitoring, CI/CD, and FinOps automation projects.
@@ -91,3 +91,18 @@ Built a serverless AWS FinOps cleanup solution using AWS Lambda (`boto3`) and le
 
 - **Project Link:** [Project 06 Documentation](./project06/README.md)
 - **Demo:** [Watch Here](https://youtu.be/Kx_S4AqvnjA)
+
+---
+
+## Project 07 — Static Website Hosting on Amazon S3 with CloudFront & Origin Access Control (OAC)
+
+Hosted a static website (`mycloudsite`) on a completely private Amazon S3 bucket (`mycloudsite-static-origin`, Block All Public Access enabled) and delivered it globally over HTTPS using Amazon CloudFront and Origin Access Control (OAC).
+
+<p align="center">
+  <a href="./project07/README.md">
+    <img src="./project07/public/S3_cloudfront.gif" alt="Amazon S3 and CloudFront OAC Architecture Animation" />
+  </a>
+</p>
+
+- **Project Link:** [Project 07 Documentation](./project07/README.md)
+- **Demo:** [Watch Here](https://youtu.be/wcj3o_-5QVA)
