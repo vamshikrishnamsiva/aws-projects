@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Static website hosted on Amazon S3 and delivered globally through Amazon CloudFront.">
+    <title>Amazon S3 + CloudFront</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="bar">
+            <div class="logo">my<b>cloud</b>site</div>
+            <nav>
+                <a href="#how">Architecture</a>
+                <a href="#cache">Caching</a>
+                <a href="#features">Features</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div>
+            <div class="tag">AWS CLOUD INFRASTRUCTURE</div>
+
+            <h1>Stored on Amazon S3. Delivered by CloudFront.</h1>
+
+            <p>
+                A static website delivered globally through AWS edge
+                locations with secure HTTPS connections, intelligent
+                caching, and reduced latency.
+            </p>
+
+            <a class="btn" href="#how">Explore Architecture</a>
+        </div>
+    </section>
+
+    <main>
+
+        <h2 id="how">How it works</h2>
+
+        <p class="description">
+            Amazon S3 stores the website files, while Amazon CloudFront
+            delivers the content through its global network of edge locations.
+        </p>
+
+        <div class="flow">
+
+            <div class="node">
+                <span class="node-label">CLIENT</span>
+                Web Browser
+                <small>HTTPS request</small>
+            </div>
+
+            <div class="arrow">&rarr;</div>
+
+            <div class="node cloudfront">
+                <span class="node-label">CDN</span>
+                Amazon CloudFront
+                <small>Global edge locations</small>
+            </div>
+
+            <div class="arrow">&rarr;</div>
+
+            <div class="node">
+                <span class="node-label">ORIGIN</span>
+                Amazon S3
+                <small>Private bucket · OAC</small>
+            </div>
+
+            <div class="arrow">&rarr;</div>
+
+            <div class="node">
+                <span class="node-label">CONTENT</span>
+                Website Files
+                <small>HTML · CSS · JavaScript</small>
+            </div>
+
+        </div>
+
+        <h2 id="cache">CloudFront caching</h2>
+
+        <div class="cache-grid">
+
+            <article class="cache-card hit">
+                <span class="status">CACHE HIT</span>
+
+                <h3>Served from the edge</h3>
+
+                <p>
+                    When the requested content is available in the
+                    CloudFront cache, it is delivered directly from
+                    the edge without contacting the S3 origin.
+                </p>
+
+                <div class="cache-flow">
+                    Browser &harr; CloudFront
+                </div>
+            </article>
+
+            <article class="cache-card miss">
+                <span class="status">CACHE MISS</span>
+
+                <h3>Retrieved from the origin</h3>
+
+                <p>
+                    If the content is unavailable in the CloudFront
+                    caching layers, CloudFront retrieves it from
+                    Amazon S3 and caches it according to the
+                    configured cache policy.
+                </p>
+
+                <div class="cache-flow">
+                    Browser &harr; CloudFront &harr; S3
+                </div>
+            </article>
+
+        </div>
+
+        <h2 id="features">Why Amazon S3 + CloudFront?</h2>
+
+        <div class="list">
+
+            <div class="row">
+                <strong>Global delivery</strong>
+                <span>
+                    Content is distributed through AWS edge locations
+                    around the world, reducing latency for users.
+                </span>
+            </div>
+
+            <div class="row">
+                <strong>Secure HTTPS</strong>
+                <span>
+                    CloudFront supports encrypted HTTPS connections
+                    using TLS certificates.
+                </span>
+            </div>
+
+            <div class="row">
+                <strong>Private origin</strong>
+                <span>
+                    Origin Access Control (OAC) allows CloudFront to
+                    access the S3 bucket without making it publicly accessible.
+                </span>
+            </div>
+
+            <div class="row">
+                <strong>Edge caching</strong>
+                <span>
+                    Frequently requested content is cached closer to
+                    users, reducing requests to the S3 origin.
+                </span>
+            </div>
+
+            <div class="row">
+                <strong>No servers</strong>
+                <span>
+                    No EC2 instances to provision, maintain, patch,
+                    or restart.
+                </span>
+            </div>
+
+            <div class="row">
+                <strong>Durable storage</strong>
+                <span>
+                    Amazon S3 is designed for 99.999999999%
+                    object durability.
+                </span>
+            </div>
+
+            <div class="row">
+                <strong>Scalability</strong>
+                <span>
+                    AWS manages the underlying infrastructure to
+                    accommodate changing traffic demands.
+                </span>
+            </div>
+
+            <div class="row">
+                <strong>Pay per use</strong>
+                <span>
+                    Usage-based pricing for storage, requests,
+                    content delivery, and other applicable charges.
+                </span>
+            </div>
+
+            <div class="row">
+                <strong>Easy deployment</strong>
+                <span>
+                    Upload updated website files using
+                    <code>aws s3 sync</code> and invalidate the
+                    CloudFront cache when necessary.
+                </span>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        Hosted on <b>Amazon S3</b>
+        &middot;
+        Delivered by <b>Amazon CloudFront</b>
+        &middot;
+        <span id="year"></span>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
