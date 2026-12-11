@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/DevOps-Cloud_Architecture-blue?style=for-the-badge" alt="DevOps" />
-  <img src="https://img.shields.io/badge/AWS_Projects-5/7_Completed-success?style=for-the-badge" alt="AWS Projects" />
+  <img src="https://img.shields.io/badge/AWS_Projects-6/8_Completed-success?style=for-the-badge" alt="AWS Projects" />
 </p>
 
 A collection of hands-on AWS cloud infrastructure, serverless, monitoring, CI/CD, and FinOps automation projects.
@@ -106,3 +106,18 @@ Hosted a static website (`mycloudsite`) on a completely private Amazon S3 bucket
 
 - **Project Link:** [Project 07 Documentation](./project07/README.md)
 - **Demo:** [Watch Here](https://youtu.be/wcj3o_-5QVA)
+
+---
+
+## Project 08 — Containerized Flask App Deployment on Amazon ECR & ECS with Distroless Docker
+
+Containerized a Python Flask REST API using a multi-stage Distroless Docker build (`21.31 MB`), pushed it to a private Amazon ECR repository (`flask-app`), deployed it on Amazon ECS (`flask-app-cluster`), and debugged runtime logs in Amazon CloudWatch Logs.
+
+<p align="center">
+  <a href="./project08/README.md">
+    <img src="./project08/public/08.png" alt="Flask Container Running in Amazon ECS via CloudWatch Logs" />
+  </a>
+</p>
+
+- **Project Link:** [Project 08 Documentation](./project08/README.md)
+- **Demo:** [Watch Here](https://youtu.be/BC_tbwontvU)

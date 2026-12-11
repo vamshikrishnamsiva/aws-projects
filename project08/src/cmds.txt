@@ -1,0 +1,23 @@
+Login Cmd: 
+aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin REPLACEWITHURAWSID.dkr.ecr.us-east-1.amazonaws.com
+
+
+Build cmd & directly tags the image with aws ecr account
+docker build -t REPLACEWITHURAWSID.dkr.ecr.us-east-1.amazonaws.com/flask-app:latest .
+
+Push the image
+docker push REPLACEWITHURAWSID.dkr.ecr.us-east-1.amazonaws.com/flask-app:latest
+
+verify the image
+aws ecr list-images --repository-name flask-app --region us-east-1
+
+Image rebuild
+docker build --no-cache -t REPLACEWITHURAWSID.dkr.ecr.us-east-1.amazonaws.com/flask-app:latest .
+
+
+local test
+docker run --rm -p 3000:3000 REPLACEWITHURAWSID.dkr.ecr.us-east-1.amazonaws.com/flask-app:latest
+
+push image
+docker push REPLACEWITHURAWSID.dkr.ecr.us-east-1.amazonaws.com/flask-app:latest
+
