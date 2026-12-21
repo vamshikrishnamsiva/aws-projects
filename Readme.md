@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/DevOps-Cloud_Architecture-blue?style=for-the-badge" alt="DevOps" />
-  <img src="https://img.shields.io/badge/AWS_Projects-6/8_Completed-success?style=for-the-badge" alt="AWS Projects" />
+  <img src="https://img.shields.io/badge/AWS_Projects-7/9_Completed-success?style=for-the-badge" alt="AWS Projects" />
 </p>
 
 A collection of hands-on AWS cloud infrastructure, serverless, monitoring, CI/CD, and FinOps automation projects.
@@ -40,7 +40,7 @@ Hosted a fully serverless static website on Amazon S3 (`prod-portfolio-086`) by 
 
 ---
 
-## Project 03 — AWS Infrastructure Automation *(In Progress)*
+## Project 03 — AWS Infrastructure Cloudformation *(In Progress)*
 
 <p>
   <img src="https://img.shields.io/badge/AWS_Projects-In_Progress-yellow?style=for-the-badge" alt="AWS Projects" />
@@ -121,3 +121,18 @@ Containerized a Python Flask REST API using a multi-stage Distroless Docker buil
 
 - **Project Link:** [Project 08 Documentation](./project08/README.md)
 - **Demo:** [Watch Here](https://youtu.be/BC_tbwontvU)
+
+---
+
+## Project 09 — ZeroClickInfraDeploy (Automated Multi-AZ VPC, ALB, Bastion & Private EC2)
+
+Automated provisioning of a secure multi-AZ AWS VPC infrastructure (`us-east-1a` & `us-east-1b`) featuring public/private subnets, Internet Gateway, NAT Gateway, an admin-only Bastion Host, and an Application Load Balancer routing traffic across private Apache HTTP servers.
+
+<p align="center">
+  <a href="./project09/README.md">
+    <img src="./project09/public/zeroclickinfra01.gif" alt="ZeroClickInfraDeploy AWS Multi-AZ Architecture Animation" />
+  </a>
+</p>
+
+- **Project Link:** [Project 09 Documentation](./project09/README.md)
+- **GitHub Repository:** [zeroclickinfradeploy](https://github.com/vamshikrishnamsiva/zeroclickinfradeploy)
